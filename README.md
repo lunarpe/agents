@@ -29,6 +29,10 @@ Privacy policy: https://lunarpe.com/privacy
 
 Terms of service: https://lunarpe.com/terms
 
+## Support
+
+Email support@lunarpe.com or visit https://www.lunarpe.com/contact
+
 ## License
 
 MIT.

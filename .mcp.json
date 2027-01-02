@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lunar": {
+      "type": "http",
+      "url": "https://api.lunarpe.com/mcp"
+    }
+  }
+}

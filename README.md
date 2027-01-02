@@ -1,18 +1,18 @@
 # Lunar
 
-Lunar is software for running an after-school academy (music, dance, sports, art, tuition). This plugin lets an academy owner or admin work with their own Lunar account from a conversation with Claude: students, enquiries and follow-ups, events, admission forms, pages and the academy website, and usage reports. It also helps you prepare courses, programs, fees and batches in a table you can review. It connects to the Lunar server at https://api.lunarpe.com/mcp and includes a skill that tells Claude how to use it.
+Lunar is software for running an after-school academy (music, dance, sports, art, tuition). This plugin lets an academy owner or admin work with their own Lunar account from a conversation with your AI assistant: students, enquiries and follow-ups, events, admission forms, pages and the academy website, and usage reports. It also helps you prepare courses, programs, fees and batches in a table you can review. It connects to the Lunar server at https://api.lunarpe.com/mcp and includes guidance on how the assistant should use it.
 
 ## Getting started
 
-Add the plugin from the Claude plugin directory. Then connect Lunar from the plugin's Connectors section and sign in with your Lunar account. Claude then asks which of your academies to work on, and every change applies to that academy only. Setup help: https://lunarpe.com/help/connect-ai-assistant
+Add the plugin from your assistant's plugin directory. Then connect Lunar and sign in with your Lunar account. The assistant then asks which of your academies to work on, and every change applies to that academy only. Setup help: https://lunarpe.com/help/connect-ai-assistant
 
 ## What it does with student and children's data
 
 Academies use Lunar for children's records, such as a student's name, date of birth, guardian's name and phone number, and course or batch. This plugin uses that data only to show it to you and to create or update your academy's own records when you ask. It is visible only to people in your academy who already have access to that data in Lunar, and is not shared with other academies. The plugin does not store anything itself and does not rate or rank staff, teachers or students.
 
-## What Claude can do in your name
+## What the assistant can do in your name
 
-Reading records changes nothing. With your confirmation, Claude can also:
+Reading records changes nothing. With your confirmation, the assistant can also:
 
 - **Create or change records:** students, enquiries (including moving an enquiry to "enrolled", which turns it into a student), events, forms, pages, and your website's draft.
 - **Delete:** a student, event or form. Lunar refuses to delete a student who still has active services or unpaid bills.
@@ -21,7 +21,7 @@ Reading records changes nothing. With your confirmation, Claude can also:
 
 Creating or updating a student or enquiry can cause the academy's own automated messages in Lunar (for example welcome notes and reminders to families) to go out, exactly as it would in the Lunar app. The plugin cannot send messages of its own, take payments, or record payments.
 
-Claude is instructed to ask for a clear "yes" before deleting, publishing, moving an enquiry to enrolled, or changing many records at once.
+The assistant is instructed to ask for a clear "yes" before deleting, publishing, moving an enquiry to enrolled, or changing many records at once.
 
 ## Privacy and terms
 

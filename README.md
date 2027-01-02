@@ -4,7 +4,7 @@ Lunar is software for running an after-school academy (music, dance, sports, art
 
 ## Getting started
 
-In Claude Code, run `/plugin install lunar --marketplace lunarpe/agents` (needs Claude Code 2.1.275 or later). Elsewhere, add the plugin from the directory. Then connect Lunar from the plugin's Connectors section and sign in with your Lunar account. Claude then asks which of your academies to work on, and every change applies to that academy only. Setup help: https://lunarpe.com/help/connect-ai-assistant
+In Claude Code, run `/plugin install academy-manager --marketplace lunarpe/agents` (needs Claude Code 2.1.275 or later). Elsewhere, add the plugin from the directory. Then connect Lunar from the plugin's Connectors section and sign in with your Lunar account. Claude then asks which of your academies to work on, and every change applies to that academy only. Setup help: https://lunarpe.com/help/connect-ai-assistant
 
 ## What it does with student and children's data
 

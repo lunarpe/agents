@@ -8,6 +8,7 @@
     "url": "https://lunarpe.com"
   },
   "homepage": "https://lunarpe.com/help/connect-ai-assistant",
+  "documentationUrl": "https://lunarpe.com/help/connect-ai-assistant",
   "repository": "https://github.com/lunarpe/agents",
   "license": "MIT",
   "keywords": [

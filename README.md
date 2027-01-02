@@ -29,6 +29,10 @@ Claude is instructed to ask for a clear "yes" before deleting, publishing, movin
 - `.mcp.json`: the Lunar server address
 - `skills/lunar-academy-management/SKILL.md`: how Claude should work with Lunar
 
+## Privacy and terms
+
+[Privacy policy](https://lunarpe.com/privacy) and [terms of service](https://lunarpe.com/terms).
+
 ## License
 
 MIT, see `LICENSE`.
